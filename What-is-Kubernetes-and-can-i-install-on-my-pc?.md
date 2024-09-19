@@ -76,3 +76,4 @@ kubectl get pods
 ### Conclusion
 
 Both Minikube and Docker Desktop provide convenient ways to run Kubernetes locally, allowing you to develop and test applications before deploying them to production. If you have any specific questions or need further guidance, feel free to ask!
+[Docker VS Kubernetes](https://github.com/NicholasMelito/IS373/wiki/What-is-the-difference-between-Kubernetes-and-Docker%3F%3F)
