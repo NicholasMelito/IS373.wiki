@@ -6,6 +6,8 @@
 - **Isolation**: Containers run in isolation, preventing conflicts between applications.
 - **Ecosystem**: Extensive tools and services, including Docker Hub for sharing containers.
 
+![Docker Logo](https://blog.codewithdan.com/wp-content/uploads/2023/06/Docker-Logo.png)
+
 ### Installing Docker
 
 The installation process varies depending on your operating system. Here’s a general guide for the most common platforms:
