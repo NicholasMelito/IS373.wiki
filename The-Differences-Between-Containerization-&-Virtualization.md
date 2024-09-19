@@ -12,5 +12,7 @@ Containerization
 - **Isolation**: While containers provide a level of isolation, they share the same kernel, which can make them less secure than VMs in certain scenarios.
 - **Use Case**: Ideal for microservices architectures, rapid deployment, and environments where quick scaling and resource efficiency are critical.
 
+![-](https://www.netapp.com/media/container-vs-vm-inline1_tcm19-82163.png?v=85344?v=85344)
+
 In summary, virtualization is more heavyweight and provides strong isolation, while containerization is lightweight and efficient, allowing for faster development and deployment cycles.
 [What is Docker?](https://github.com/NicholasMelito/IS373/wiki/What-is-Docker-and-how-to-install!)
