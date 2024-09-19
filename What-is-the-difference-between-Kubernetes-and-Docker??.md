@@ -1,5 +1,7 @@
 Kubernetes and Docker are often mentioned together in the context of containerized applications, but they serve different purposes and address different aspects of containerization.
 
+![Kubernetes VS Docker](https://www.bretfisher.com/content/images/size/w600/2022/02/kubernetes-vs-docker-1-1.png)
+
 1. **Docker**:
    - **Purpose**: Docker is a platform for developing, shipping, and running applications in containers. Containers are lightweight, standalone, and executable packages that include everything needed to run a piece of software: the code, runtime, libraries, and dependencies.
    - **Components**:
