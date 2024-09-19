@@ -7,6 +7,8 @@
 - **Load Balancing**: Distribute network traffic efficiently to ensure application availability.
 - **Service Discovery**: Automatically assign IP addresses and a single DNS name for a set of containers.
 
+![Kubernetes Logo](https://sp-ao.shortpixel.ai/client/to_auto,q_lossy,ret_img,w_1024/https://concisesoftware.com/wp-content/uploads/2020/01/Kubernetes-logo-1024x576.png)
+
 ### Installing Kubernetes on Your PC
 
 You can install Kubernetes locally using tools like **Minikube** or **Docker Desktop**. Here's how to do it with both methods:
