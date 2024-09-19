@@ -59,6 +59,6 @@ Benefits of Virtualization
 - **Disaster Recovery**: Rapidly restoring systems and data using VM snapshots and backups.
 
 In essence, virtualization enables more efficient use of hardware, improved scalability, and better resource management in IT environments.
-
+![-](https://www.netapp.com/media/container-vs-vm-inline1_tcm19-82163.png?v=85344?v=85344)
 To understand more about the differences between containerization and virtualization, check out the link:
 [Containerization VS Virtualization](https://github.com/NicholasMelito/IS373/wiki/The-Differences-Between-Containerization-&-Virtualization)
